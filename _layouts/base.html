@@ -1,5 +1,9 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en-US' }}" data-theme="system">
+{% assign merida_variant = 'vanilla' %}
+{% if site.merida_variant == 'hacker' %}
+  {% assign merida_variant = 'hacker' %}
+{% endif %}
+<html lang="{{ site.lang | default: 'en-US' }}" data-merida-variant="{{ merida_variant }}"{% if merida_variant == 'vanilla' %} data-theme="system"{% endif %}>
   <!-- Headers   -->
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">

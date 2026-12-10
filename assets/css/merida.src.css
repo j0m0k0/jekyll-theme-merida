@@ -2,6 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
 
 @import "tailwindcss";
+@import "../../_styles/palettes.css";
 
 @source "../../_drafts/**/*.html";
 @source "../../_includes/**/*.html";
@@ -9,184 +10,20 @@
 @source "../../_news/**/*.html";
 @source "../../_pages/**/*.html";
 @source "../../_posts/**/*.html";
+@source "../scripts/*.js";
 
 @plugin "@tailwindcss/typography";
-
-:root {
-  --bg-main: var(--color-white);
-  --border-main: var(--color-gray-400);
-  --navbar-bg: var(--color-gray-50);
-  --navbar-active-item: var(--color-blue-200);
-  --text: var(--color-black);
-  --text-bold: var(--color-gray-900);
-  --modal: var(--color-white);
-  --footer: var(--color-gray-700);
-  --tag: var(--color-gray-200);
-  --tag-text: var(--color-gray-700);
-  --post-cover: var(--color-gray-100);
-  --card: var(--color-gray-50);
-  --bibtext: var(--color-neutral-200);
-  --table-header: var(--color-black);
-  --table-header-bg: var(--color-gray-100);
-  --table-text: var(--color-gray-700);
-  --table-row-hover: var(--color-gray-50);
-  --search-row-hover: var(--color-gray-100);
-  --search-bar-bg: var(--color-gray-200);
-  --time: var(--color-gray-200);
-}
-
-html[data-theme="light"] {
-  --bg-main: var(--color-white);
-  --border-main: var(--color-gray-400);
-  --navbar-bg: var(--color-gray-50);
-  --navbar-active-item: var(--color-blue-200);
-  --text: var(--color-black);
-  --text-bold: var(--color-gray-900);
-  --modal: var(--color-white);
-  --footer: var(--color-gray-100);
-  --tag: var(--color-gray-200);
-  --tag-text: var(--color-gray-700);
-  --post-cover: var(--color-gray-100);
-  --card: var(--color-gray-50);
-  --bibtext: var(--color-neutral-200);
-  --table-header: var(--color-black);
-  --table-header-bg: var(--color-gray-100);
-  --table-text: var(--color-gray-700);
-  --table-row-hover: var(--color-gray-50);
-  --search-row-hover: var(--color-gray-100);
-  --search-bar-bg: var(--color-gray-200);
-  --time: var(--color-gray-200);
-
-
-  .main a {
-    @apply text-blue-700;
-  }
-
-  :not(pre) > code {
-    @apply text-gray-600;
-    @apply bg-blue-50;
-  }
-
-
-}
-
-html[data-theme="dark"] {
-  --bg-main: rgb(27 27 30);
-  --border-main: var(--color-gray-600);
-  --navbar-bg: var(--color-gray-800);
-  --navbar-active-item: var(--color-gray-900);
-  --text: rgb(175 176 177);
-  --text-bold: var(--color-gray-200);
-  --modal: var(--color-gray-800);
-  --footer: var(--color-gray-700);
-  --tag: var(--color-gray-700);
-  --tag-text: var(--color-gray-200);
-  --post-cover: var(--color-gray-800);
-  --card: var(--color-gray-800);
-  --bibtext: var(--color-neutral-700);
-  --table-header: var(--color-white);
-  --table-header-bg: var(--color-gray-700);
-  --table-text: var(--color-gray-100);
-  --table-row-hover: var(--color-gray-600);
-  --search-row-hover: var(--color-gray-700);
-  --search-bar-bg: var(--color-gray-700);
-  --time: var(--color-gray-600);
-
-  .main a {
-    @apply text-blue-400;
-  }
-
-  footer a {
-    @apply text-blue-300;
-  }
-
-  :not(pre) > code {
-    @apply text-white;
-    @apply bg-gray-600;
-  }
-}
-
-@media (prefers-color-scheme: light) {
-  html[data-theme="system"] {
-    --bg-main: var(--color-white);
-    --border-main: var(--color-gray-400);
-    --navbar-bg: var(--color-gray-50);
-    --navbar-active-item: var(--color-blue-200);
-    --text: var(--color-black);
-    --text-bold: var(--color-gray-900);
-    --modal: var(--color-white);
-    --footer: var(--color-gray-100);
-    --tag: var(--color-gray-200);
-    --tag-text: var(--color-gray-700);
-    --post-cover: var(--color-gray-100);
-    --card: var(--color-gray-50);
-    --bibtext: var(--color-neutral-200);
-    --table-header: var(--color-black);
-    --table-header-bg: var(--color-gray-100);
-    --table-text: var(--color-gray-700);
-    --table-row-hover: var(--color-gray-50);
-    --search-row-hover: var(--color-gray-100);
-    --search-bar-bg: var(--color-gray-200);
-    --time: var(--color-gray-200);
-
-    .main a {
-      @apply text-blue-700;
-    }
-
-
-    :not(pre) > code {
-      @apply text-gray-600;
-      @apply bg-blue-50;
-    }
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  html[data-theme="system"] {
-    --bg-main: rgb(27 27 30);
-    --border-main: var(--color-gray-600);
-    --navbar-bg: var(--color-gray-800);
-    --navbar-active-item: var(--color-gray-900);
-    --text: rgb(175 176 177);
-    --text-bold: var(--color-gray-200);
-    --modal: var(--color-gray-800);
-    --foter: var(--color-gray-700);
-    --tag: var(--color-gray-700);
-    --tag-text: var(--color-gray-200);
-    --post-cover: var(--color-gray-800);
-    --card: var(--color-gray-800);
-    --bibtext: var(--color-neutral-700);
-    --table-header: var(--color-white);
-    --table-header-bg: var(--color-gray-700);
-    --table-text: var(--color-gray-100);
-    --table-row-hover: var(--color-gray-600);
-    --search-row-hover: var(--color-gray-700);
-    --search-bar-bg: var(--color-gray-700);
-    --time: var(--color-gray-600);
-
-    .main a {
-      @apply text-blue-400;
-    }
-
-    footer a {
-      @apply text-blue-300;
-    }
-
-    :not(pre) > code {
-      @apply text-white;
-      @apply bg-gray-600;
-    }
-  }
-}
-
 
 @theme {
   --font-sans: "Source Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
   "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   --font-main: var(--font-sans);
+}
 
+@theme inline {
   --color-border-main: var(--border-main);
-  --color-primary: var(--color-blue-600);
+  --color-primary: var(--primary);
+  --color-muted: var(--muted);
 }
 
 @layer utilities {
@@ -196,6 +33,80 @@ html[data-theme="dark"] {
     --tw-prose-bold: var(--text-bold);
     --tw-prose-quotes: var(--text);
     --tw-prose-italics: var(--text);
+  }
+
+  [data-merida-variant="hacker"] .prose {
+    --tw-prose-lead: var(--text);
+    --tw-prose-links: var(--link);
+    --tw-prose-counters: var(--text);
+    --tw-prose-bullets: var(--text);
+    --tw-prose-hr: var(--border-main);
+    --tw-prose-quote-borders: var(--border-main);
+    --tw-prose-captions: var(--text);
+    --tw-prose-kbd: var(--text);
+    --tw-prose-kbd-shadows: color-mix(in srgb, var(--text) 10%, transparent);
+    --tw-prose-code: var(--inline-code-text);
+    --tw-prose-pre-code: var(--syntax-text);
+    --tw-prose-pre-bg: var(--syntax-bg);
+    --tw-prose-th-borders: var(--table-header-border);
+    --tw-prose-td-borders: var(--table-border);
+  }
+}
+
+[data-merida-variant="hacker"] {
+  --font-main: monospace;
+  --font-mono: var(--font-main);
+  --default-mono-font-family: var(--font-main);
+
+  accent-color: var(--text);
+  background-color: var(--bg-main);
+  color: var(--text);
+
+  a[href] {
+    text-decoration: underline dotted 1px;
+    text-underline-offset: 0.15em;
+
+    &:hover {
+      text-decoration-style: solid;
+    }
+  }
+
+  /* RGB dots fill the first two rows of each tile, followed by a dark scanline. */
+  @media (forced-colors: none) {
+    &::before, &::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      pointer-events: none;
+      opacity: 0.7;
+    }
+
+    &::before {
+      background: repeating-linear-gradient(to right,
+        var(--hacker-texture-red) 0 1px,
+        var(--hacker-texture-green) 1px 2px,
+        var(--hacker-texture-blue) 2px 3px);
+      mask-image: repeating-linear-gradient(black 0 2px, transparent 2px 3px);
+    }
+
+    &::after {
+      background: repeating-linear-gradient(transparent 0 2px, var(--hacker-scanline) 2px 3px);
+    }
+  }
+
+  ::placeholder {
+    color: currentColor;
+    opacity: 0.7;
+  }
+
+  ::selection, mark {
+    color: var(--bg-main);
+    background-color: var(--text);
+  }
+
+  :focus-visible {
+    outline-color: var(--text);
   }
 }
 
@@ -220,6 +131,11 @@ img:has(+ em) {
 
 .main a {
   @apply no-underline;
+  color: var(--link);
+}
+
+footer a {
+  color: var(--footer-link, revert-layer);
 }
 
 .manual-h1 {
@@ -244,14 +160,16 @@ ul.task-list li input[type="checkbox"] {
 
 /* Make checked tasks green */
 ul.task-list li input[type="checkbox"]:checked + * {
-  @apply text-green-600 font-medium;
+  @apply font-medium;
+  color: var(--task-checked);
 }
 
 
 /* All tables except ones inside .highlight */
 
 .main table:not(.highlight table) {
-  @apply border-collapse border border-gray-200 text-left mb-4 min-w-full;
+  @apply border-collapse border text-left mb-4 min-w-full;
+  border-color: var(--table-border);
 
   caption {
     @apply text-sm font-semibold mb-2;
@@ -262,11 +180,13 @@ ul.task-list li input[type="checkbox"]:checked + * {
   }
 
   th {
-    @apply px-4 py-2 border-b border-gray-300 font-medium text-[var(--table-header)];
+    @apply px-4 py-2 border-b font-medium text-[var(--table-header)];
+    border-color: var(--table-header-border);
   }
 
   td {
-    @apply px-4 py-2 border-b border-gray-200 text-[var(--table-text)];
+    @apply px-4 py-2 border-b text-[var(--table-text)];
+    border-color: var(--table-border);
   }
 
   tbody tr:hover {
@@ -276,7 +196,8 @@ ul.task-list li input[type="checkbox"]:checked + * {
   /* Optional: for color swatches or inner divs */
 
   td div[data-theme] {
-    @apply w-12 aspect-square border border-gray-300;
+    @apply w-12 aspect-square border;
+    border-color: var(--table-header-border);
   }
 }
 
@@ -293,6 +214,8 @@ ul.task-list li input[type="checkbox"]:checked + * {
   @apply rounded;
   @apply font-light;
   @apply font-main;
+  color: var(--inline-code-text);
+  background-color: var(--inline-code-bg);
 }
 
 :not(pre) > code:before, :not(pre) > code:after {
@@ -328,7 +251,8 @@ p + .highlighter-rouge .highlight {
 }
 
 .rouge-gutter {
-  @apply border-r border-gray-300 pr-2;
+  @apply border-r pr-2;
+  border-color: var(--code-gutter-border);
 }
 
 .rouge-code pre {
@@ -346,8 +270,15 @@ p + .highlighter-rouge .highlight {
 
 /* for making copy button accessible in mobile and tablet */
 .copy-button {
+  color: var(--copy-text);
+  border-color: var(--copy-border);
+  background-color: var(--copy-bg);
   touch-action: manipulation; /* ensures the tap is recognized */
   z-index: 10; /* above everything */
+
+  @variant hover {
+    background-color: var(--copy-hover);
+  }
 }
 
 /* ************************************************************** */

@@ -1,5 +1,5 @@
 <!-- Search Modal -->
-<div class="fixed inset-0 z-50 hidden bg-black/40 flex items-start justify-center pt-24" id="search-modal">
+<div class="fixed inset-0 z-50 hidden bg-(--search-backdrop) flex items-start justify-center pt-24" id="search-modal">
 
   <div class="modal-animate bg-[var(--modal)] w-full max-w-2xl mx-4 rounded-lg shadow-lg overflow-hidden">
 
@@ -15,7 +15,7 @@
         >
 
         <button
-          class="hover:cursor-pointer absolute right-0 top-1/2 -translate-y-1/2 text-[var(--text)] hover:[var(--text-bold)] hidden"
+          class="hover:cursor-pointer absolute right-0 top-1/2 -translate-y-1/2 text-[var(--text)] hover:text-(color:--text-bold) hidden"
           id="search-clear"
           type="button"
         >
@@ -36,7 +36,7 @@
     <!-- Results -->
     <div class="h-[376px] overflow-y-auto rounded-b-lg">
       <div class="p-4 h-full flex items-center justify-center" id="search-results">
-        <p class="text-sm text-gray-500 text-center">Start typing to search...</p>
+        <p class="text-sm text-muted text-center">Start typing to search...</p>
       </div>
     </div>
   </div>

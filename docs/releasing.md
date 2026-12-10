@@ -36,7 +36,7 @@ npm install --package-lock-only
 2. Update `CHANGELOG.md`.
 3. Bump `package.json`.
 4. Run `npm install --package-lock-only`.
-5. Run `npm run css:build`.
+5. Run `npm ci` and `npm run css:build`.
 6. Run `bundle exec jekyll build`.
 7. Inspect the generated site.
 8. Commit the changes.

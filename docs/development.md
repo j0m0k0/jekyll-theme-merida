@@ -34,8 +34,8 @@ npm run dev
 
 ```json
 {
-  "css:build": "npx @tailwindcss/cli -i assets/css/merida.src.css -o assets/css/merida.css --minify",
-  "css:watch": "npx @tailwindcss/cli -i assets/css/merida.src.css -o assets/css/merida.css --minify --watch",
+  "css:build": "tailwindcss -i assets/css/merida.src.css -o assets/css/merida.css --minify",
+  "css:watch": "tailwindcss -i assets/css/merida.src.css -o assets/css/merida.css --minify --watch",
   "jekyll:serve": "node tools/jekyll-serve-config-watch.cjs",
   "dev": "concurrently \"npm:css:watch\" \"npm:jekyll:serve\""
 }
@@ -67,7 +67,7 @@ Jekyll writes output to `_site`. Pagefind runs after the build through `_plugins
 
 ## Adding CSS
 
-Edit `assets/css/merida.src.css`, then run:
+Edit `assets/css/merida.src.css` for shared styles or `_styles/palettes.css` for colors. Then rebuild the stylesheet.
 
 ```sh
 npm run css:build
@@ -97,7 +97,7 @@ bundle exec jekyll build
 Then inspect the generated site for:
 
 - desktop and mobile navigation
-- theme toggle
+- vanilla theme toggle and hacker fixed dark appearance
 - search modal and search results
 - blog listing and post page
 - news listing and detail page

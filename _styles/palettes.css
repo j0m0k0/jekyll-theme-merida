@@ -1,0 +1,214 @@
+@custom-variant vanilla-dark {
+  &:where([data-theme="dark"]) {
+    @slot;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &:where([data-theme="system"]) {
+      @slot;
+    }
+  }
+}
+
+/* Vanilla defaults and colors shared by both vanilla modes. */
+:root {
+  color-scheme: light;
+
+  --bg-main: var(--color-white);
+  --text: var(--color-black);
+  --text-bold: var(--color-gray-900);
+  --muted: var(--color-gray-500);
+  --primary: var(--color-blue-600);
+  --link: var(--color-blue-700);
+  --border-main: var(--color-gray-400);
+
+  --navbar-bg: var(--color-gray-50);
+  --navbar-border: var(--color-blue-100);
+  --navbar-active-item: var(--color-blue-200);
+  --navbar-hover: var(--color-blue-400);
+  --menu-icon: var(--color-blue-300);
+  --footer: var(--color-gray-100);
+  --footer-hover: var(--color-blue-500);
+
+  --card: var(--color-gray-50);
+  --time: var(--color-gray-200);
+  --tag: var(--color-gray-200);
+  --tag-text: var(--color-gray-700);
+  --post-cover: var(--color-gray-100);
+  --post-tag: var(--color-gray-700);
+  --post-tag-text: var(--color-white);
+  --breadcrumb-divider: var(--color-gray-400);
+  --task-checked: var(--color-green-600);
+
+  --modal: var(--color-white);
+  --search-backdrop: rgb(0 0 0 / 0.4);
+  --search-bar-bg: var(--color-gray-200);
+  --search-row-hover: var(--color-gray-100);
+
+  --table-header: var(--color-black);
+  --table-header-bg: var(--color-gray-100);
+  --table-header-border: var(--color-gray-300);
+  --table-text: var(--color-gray-700);
+  --table-border: var(--color-gray-200);
+  --table-row-hover: var(--color-gray-50);
+
+  --bib-venue: var(--color-neutral-500);
+  --bib-abstract: var(--color-neutral-600);
+  --bibtext: var(--color-neutral-200);
+  --paper-link: #55a194;
+  --paper-hover: #ddece9;
+  --code-link: #f16a6f;
+  --code-hover: #fce1e2;
+  --slides-link: var(--color-violet-500);
+  --slides-hover: var(--color-violet-200);
+  --bibtex-link: var(--color-blue-500);
+  --bibtex-hover: var(--color-blue-100);
+
+  --inline-code-text: var(--color-gray-600);
+  --inline-code-bg: var(--color-blue-50);
+  --code-gutter-border: var(--color-gray-300);
+  --copy-text: var(--color-white);
+  --copy-border: var(--color-white);
+  --copy-bg: var(--color-gray-600);
+  --copy-hover: var(--color-gray-700);
+
+  --syntax-text: #c9d1d9;
+  --syntax-bg: #161b22;
+  --syntax-keyword: #ff7b72;
+  --syntax-error: #f0f6fc;
+  --syntax-error-bg: #8e1519;
+  --syntax-deleted: #ffdcd7;
+  --syntax-deleted-bg: #67060c;
+  --syntax-name: #ffa657;
+  --syntax-tag: #7ee787;
+  --syntax-inserted: #aff5b4;
+  --syntax-inserted-bg: #033a16;
+  --syntax-literal: #79c0ff;
+  --syntax-heading: #1f6feb;
+  --syntax-string: #a5d6ff;
+  --syntax-function: #d2a8ff;
+  --syntax-comment: #8b949e;
+
+  @variant vanilla-dark {
+    color-scheme: dark;
+
+    --bg-main: rgb(27 27 30);
+    --text: rgb(175 176 177);
+    --text-bold: var(--color-gray-200);
+    --link: var(--color-blue-400);
+    --border-main: var(--color-gray-600);
+
+    --navbar-bg: var(--color-gray-800);
+    --navbar-active-item: var(--color-gray-900);
+    --footer: var(--color-gray-700);
+    --footer-link: var(--color-blue-300);
+
+    --card: var(--color-gray-800);
+    --time: var(--color-gray-600);
+    --tag: var(--color-gray-700);
+    --tag-text: var(--color-gray-200);
+    --post-cover: var(--color-gray-800);
+
+    --modal: var(--color-gray-800);
+    --search-bar-bg: var(--color-gray-700);
+    --search-row-hover: var(--color-gray-700);
+
+    --table-header: var(--color-white);
+    --table-header-bg: var(--color-gray-700);
+    --table-text: var(--color-gray-100);
+    --table-row-hover: var(--color-gray-600);
+
+    --bibtext: var(--color-neutral-700);
+    --inline-code-text: var(--color-white);
+    --inline-code-bg: var(--color-gray-600);
+  }
+}
+
+:root[data-merida-variant="hacker"] {
+  color-scheme: dark;
+
+  --hacker-bg: #0a0a0a;
+  --hacker-surface: #111;
+  --hacker-hover: #1a1a1a;
+  --hacker-green: #33fe33;
+  --hacker-texture-red: rgb(166 20 0 / 0.25);
+  --hacker-texture-green: rgb(0 123 102 / 0.17);
+  --hacker-texture-blue: rgb(10 0 121 / 0.19);
+  --hacker-scanline: rgb(0 0 0 / 0.53);
+
+  --bg-main: var(--hacker-bg);
+  --text: var(--hacker-green);
+  --text-bold: var(--hacker-green);
+  --muted: var(--hacker-green);
+  --primary: var(--hacker-green);
+  --link: var(--hacker-green);
+  --border-main: var(--hacker-green);
+
+  --navbar-bg: var(--hacker-bg);
+  --navbar-border: var(--hacker-green);
+  --navbar-active-item: var(--hacker-hover);
+  --navbar-hover: var(--hacker-green);
+  --menu-icon: var(--hacker-green);
+  --footer: var(--hacker-bg);
+  --footer-link: var(--hacker-green);
+  --footer-hover: var(--hacker-green);
+
+  --card: var(--hacker-surface);
+  --time: var(--hacker-bg);
+  --tag: var(--hacker-green);
+  --tag-text: var(--hacker-bg);
+  --post-cover: var(--hacker-surface);
+  --post-tag: var(--tag);
+  --post-tag-text: var(--tag-text);
+  --breadcrumb-divider: var(--hacker-green);
+  --task-checked: var(--hacker-green);
+
+  --modal: var(--hacker-bg);
+  --search-backdrop: color-mix(in srgb, var(--hacker-bg) 75%, transparent);
+  --search-bar-bg: var(--hacker-bg);
+  --search-row-hover: var(--hacker-hover);
+
+  --table-header: var(--hacker-green);
+  --table-header-bg: var(--hacker-bg);
+  --table-header-border: var(--hacker-green);
+  --table-text: var(--hacker-green);
+  --table-border: var(--hacker-green);
+  --table-row-hover: var(--hacker-hover);
+
+  --bib-venue: var(--hacker-green);
+  --bib-abstract: var(--hacker-green);
+  --bibtext: var(--hacker-surface);
+  --paper-link: var(--hacker-green);
+  --paper-hover: var(--hacker-hover);
+  --code-link: var(--hacker-green);
+  --code-hover: var(--hacker-hover);
+  --slides-link: var(--hacker-green);
+  --slides-hover: var(--hacker-hover);
+  --bibtex-link: var(--hacker-green);
+  --bibtex-hover: var(--hacker-hover);
+
+  --inline-code-text: var(--hacker-green);
+  --inline-code-bg: var(--hacker-surface);
+  --code-gutter-border: var(--hacker-green);
+  --copy-text: var(--hacker-green);
+  --copy-border: var(--hacker-green);
+  --copy-bg: var(--hacker-bg);
+  --copy-hover: var(--hacker-hover);
+
+  --syntax-text: var(--hacker-green);
+  --syntax-bg: var(--hacker-surface);
+  --syntax-keyword: var(--syntax-text);
+  --syntax-error: var(--hacker-bg);
+  --syntax-error-bg: var(--hacker-green);
+  --syntax-deleted: var(--syntax-error);
+  --syntax-deleted-bg: var(--syntax-error-bg);
+  --syntax-name: var(--syntax-text);
+  --syntax-tag: var(--syntax-text);
+  --syntax-inserted: var(--syntax-text);
+  --syntax-inserted-bg: var(--hacker-hover);
+  --syntax-literal: var(--syntax-text);
+  --syntax-heading: var(--syntax-text);
+  --syntax-string: var(--syntax-text);
+  --syntax-function: var(--syntax-text);
+  --syntax-comment: var(--syntax-text);
+}

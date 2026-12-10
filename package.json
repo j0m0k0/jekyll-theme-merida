@@ -1,10 +1,10 @@
 {
   "name": "jekyll-theme-merida",
-  "version": "0.0.19",
+  "version": "0.0.20",
   "description": "A minimal, responsive Jekyll theme for personal, academic, and technical writing websites.",
   "scripts": {
-    "css:build": "npx @tailwindcss/cli -i assets/css/merida.src.css -o assets/css/merida.css --minify",
-    "css:watch": "npx @tailwindcss/cli -i assets/css/merida.src.css -o assets/css/merida.css --minify --watch",
+    "css:build": "tailwindcss -i assets/css/merida.src.css -o assets/css/merida.css --minify",
+    "css:watch": "tailwindcss -i assets/css/merida.src.css -o assets/css/merida.css --minify --watch",
     "jekyll:serve": "node tools/jekyll-serve-config-watch.cjs",
     "dev": "concurrently \"npm:css:watch\" \"npm:jekyll:serve\"",
     "release:gem": "bash ./tools/release-gem.sh"
@@ -28,6 +28,7 @@
   },
   "type": "commonjs",
   "devDependencies": {
+    "@tailwindcss/cli": "4.2.1",
     "@tailwindcss/typography": "^0.5.19",
     "concurrently": "^9.2.1",
     "pagefind": "^1.5.2",

@@ -51,21 +51,11 @@ function setStoredTheme(theme) {
   }
 }
 
-function getResolvedTheme(theme) {
-  if (theme !== "system") {
-    return theme;
-  }
-
-  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-}
-
 function applyTheme(theme) {
   const normalizedTheme = normalizeTheme(theme);
   const root = document.documentElement;
-  const resolvedTheme = getResolvedTheme(normalizedTheme);
 
   root.dataset.theme = normalizedTheme;
-  root.style.colorScheme = resolvedTheme;
 
   document.querySelectorAll(".theme-toggle").forEach((button) => {
     const icon = button.querySelector(".theme-toggle-icon");
@@ -82,9 +72,6 @@ function applyTheme(theme) {
 }
 
 const root = document.documentElement;
-const initialTheme = normalizeTheme(getStoredTheme() || root.dataset.theme);
-
-applyTheme(initialTheme);
 
 function initThemeSwitch() {
   let currentTheme = normalizeTheme(root.dataset.theme);
@@ -100,23 +87,14 @@ function initThemeSwitch() {
       setStoredTheme(currentTheme);
     });
   });
-
-  const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
-  const handleSystemThemeChange = () => {
-    if (normalizeTheme(root.dataset.theme) === "system") {
-      applyTheme("system");
-    }
-  };
-
-  if (typeof mediaQuery.addEventListener === "function") {
-    mediaQuery.addEventListener("change", handleSystemThemeChange);
-  } else if (typeof mediaQuery.addListener === "function") {
-    mediaQuery.addListener(handleSystemThemeChange);
-  }
 }
 
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", initThemeSwitch);
-} else {
-  initThemeSwitch();
+if (root.dataset.meridaVariant !== "hacker") {
+  applyTheme(getStoredTheme() || root.dataset.theme);
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initThemeSwitch);
+  } else {
+    initThemeSwitch();
+  }
 }

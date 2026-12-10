@@ -17,7 +17,7 @@ window.addEventListener("DOMContentLoaded", () => {
     button.textContent = "Copy";
     button.className =
       "copy-button absolute top-2 right-2 px-2 py-1 text-xs " +
-      "bg-gray-600 text-white border-white border-1 rounded hover:bg-gray-700 cursor-pointer";
+      "border-1 rounded cursor-pointer";
 
     pre.appendChild(button);
 
@@ -82,7 +82,7 @@ window.addEventListener("DOMContentLoaded", () => {
     button.textContent = "Copy";
     button.className =
       "copy-button absolute top-2 right-2 px-2 py-1 text-xs " +
-      "bg-gray-600 text-white border-white border-1 rounded hover:bg-gray-700 cursor-pointer";
+      "border-1 rounded cursor-pointer";
 
     pre.appendChild(button);
 

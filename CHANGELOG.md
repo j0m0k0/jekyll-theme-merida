@@ -1,5 +1,11 @@
 # Change Log
 
+## v0.0.20
+
+- Add the dark-only Hacker variant with a green-on-black palette, CRT scanline texture, monospace type, and dotted links. Set `merida_variant: hacker` in `_config.yml` to enable it.
+- Keep Vanilla as the default, with light, dark, and system appearance options.
+- Centralize theme and syntax highlighting colors in `_styles/palettes.css` for easier customization.
+
 ## v0.0.19
 - Make the about page profile image circular and left-align the body text.
 

@@ -127,6 +127,8 @@ Use GitHub Actions to build and deploy the site instead of the built-in Pages Je
 
 ## Theme Toggle Does Not Work
 
+Check that `merida_variant` is set to `vanilla` in `_config.yml` or left at its default. The hacker variant uses a fixed dark palette.
+
 Confirm `assets/scripts/theme-switch.js` loads in the browser. If you overrode `_includes/header.html`, include:
 
 ```html

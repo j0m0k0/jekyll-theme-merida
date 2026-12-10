@@ -4,11 +4,11 @@ layout: base
 <div class="prose prose-sm sm:prose-sm md:prose-lg min-w-full">
 <nav class="flex items-center gap-2">
   {% if page.collection == "news" %}
-  <a class="text-blue-600 hover:underline" href="{{ '/news/' | relative_url }}">News</a>
+  <a class="text-primary hover:underline" href="{{ '/news/' | relative_url }}">News</a>
   {% else %}
-  <a class="text-blue-600 hover:underline" href="{{ '/blog/' | relative_url }}">Blog</a>
+  <a class="text-primary hover:underline" href="{{ '/blog/' | relative_url }}">Blog</a>
   {% endif %}
-  <span class="text-gray-400">/</span>
+  <span class="text-(color:--breadcrumb-divider)">/</span>
   <span class="font-semibold">{{ page.title }}</span>
 </nav>
 
@@ -56,7 +56,7 @@ layout: base
       <!-- Tags -->
       <div class="flex flex-wrap gap-1 sm:gap-2 text-sm md:text-base justify-center md:justify-start">
         {% for tag in page.tags %}
-        <span class="bg-gray-700 text-white px-2 py-0.5 rounded">
+        <span class="bg-(--post-tag) text-(color:--post-tag-text) px-2 py-0.5 rounded">
         {{ tag }}
       </span>
         {% endfor %}

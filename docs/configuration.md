@@ -23,6 +23,19 @@ lang: en-US
 - `url`: canonical site origin, including protocol.
 - `lang`: optional HTML language. Defaults to `en-US`.
 
+## Theme Variant
+
+Set `merida_variant` in `_config.yml` to choose the color palette for the whole site.
+
+```yaml
+merida_variant: hacker
+```
+
+- `vanilla` gives visitors a choice of light, dark, and system appearance. It is the default when the setting is absent or unknown.
+- `hacker` uses a fixed dark palette and hides the appearance toggle.
+
+Both variants ship with the theme. Rebuild the Jekyll site to apply a variant change.
+
 ## Plugins
 
 The default configuration enables:

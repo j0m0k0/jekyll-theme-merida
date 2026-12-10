@@ -12,7 +12,7 @@ async function initPagefind() {
 function showPlaceholder(container, message = "Start typing to search...") {
   container.classList.remove("space-y-4", "block");
   container.classList.add("flex", "items-center", "justify-center", "h-full");
-  container.innerHTML = `<p class="text-sm text-gray-500 text-center">${message}</p>`;
+  container.innerHTML = `<p class="text-sm text-muted text-center">${message}</p>`;
 }
 
 // Helper: Render the Search Results

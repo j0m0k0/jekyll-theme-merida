@@ -9,7 +9,7 @@ layout: base
       {% assign sorted_news = site.news | sort: "date" | reverse %}
       {% for news in sorted_news %}
       {% if news.title %}
-      <li class="not-last:mb-4 px-3 py-2 border-l-4 border-[var(--border)] bg-[var(--card)] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+      <li class="not-last:mb-4 px-3 py-2 border-l-4 bg-[var(--card)] flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
 
         <!-- Date -->
         <time class="text-xs sm:text-sm bg-[var(--time)] text-[var(--text)] px-2 py-1 rounded w-fit sm:min-w-32 text-center">

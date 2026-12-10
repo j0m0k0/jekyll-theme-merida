@@ -1,5 +1,5 @@
 {% unless page.nav_exclude %}
-<nav class="sticky top-0 z-50 bg-[var(--navbar-bg)] border-b border-blue-100" data-pagefind-ignore>
+<nav class="sticky top-0 z-50 bg-[var(--navbar-bg)] border-b border-(--navbar-border)" data-pagefind-ignore>
   <div class="px-2 xl:px-0 max-w-theme mx-auto">
 
     <div class="flex items-center justify-between py-2">
@@ -7,17 +7,19 @@
       <div class="flex w-full items-center justify-between md:w-auto">
         <!-- Hamburger Button -->
         <button class="hover:cursor-pointer md:hidden rounded text-4xl" id="menu-btn">
-          <svg class="size-10 stroke-blue-300" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <svg class="size-10 stroke-(--menu-icon)" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </button>
 
         <div class="flex items-center gap-1 md:hidden">
-          <button aria-label="Toggle theme" class="theme-toggle flex items-center justify-center p-2 rounded text-[var(--text)] hover:text-blue-400 hover:cursor-pointer">
-            <span aria-hidden="true" class="theme-toggle-icon size-5"></span>
-          </button>
+          {% if merida_variant == 'vanilla' %}
+            <button aria-label="Toggle theme" class="theme-toggle flex items-center justify-center p-2 rounded text-[var(--text)] hover:text-(color:--navbar-hover) hover:cursor-pointer">
+              <span aria-hidden="true" class="theme-toggle-icon size-5"></span>
+            </button>
+          {% endif %}
 
-          <button aria-label="Search" class="search-open flex items-center justify-center p-2 rounded text-[var(--text)] hover:text-blue-400 hover:cursor-pointer">
+          <button aria-label="Search" class="search-open flex items-center justify-center p-2 rounded text-[var(--text)] hover:text-(color:--navbar-hover) hover:cursor-pointer">
             <svg aria-hidden="true" class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
               <path d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -31,7 +33,7 @@
           {% if site.data.menu %}
             {% for item in site.data.menu.items %}
             <li>
-              <a class="p-2 rounded text-[var(--text)] hover:text-blue-400 {% if item.url == page.url %}bg-[var(--navbar-active-item)] hover:text-[var(--text)]! {% endif %}"
+              <a class="p-2 rounded text-[var(--text)] hover:text-(color:--navbar-hover) {% if item.url == page.url %}bg-[var(--navbar-active-item)] hover:text-[var(--text)]! {% endif %}"
                  href="{{ item.url | relative_url }}">
                 {{ item.title }}
               </a>
@@ -41,16 +43,17 @@
         </ul>
 
         <ul class="flex items-center space-x-2">
-          <!-- Theme Toggle -->
-          <li>
-            <button aria-label="Toggle theme" class="theme-toggle flex items-center gap-2 p-2 rounded text-[var(--text)] hover:text-blue-400 hover:cursor-pointer">
-              <span aria-hidden="true" class="theme-toggle-icon size-5"></span>
-            </button>
-          </li>
+          {% if merida_variant == 'vanilla' %}
+            <li>
+              <button aria-label="Toggle theme" class="theme-toggle flex items-center gap-2 p-2 rounded text-[var(--text)] hover:text-(color:--navbar-hover) hover:cursor-pointer">
+                <span aria-hidden="true" class="theme-toggle-icon size-5"></span>
+              </button>
+            </li>
+          {% endif %}
 
           <!-- Search Icon -->
           <li>
-            <button class="search-open flex items-center gap-2 p-2 rounded text-[var(--text)] hover:text-blue-400 hover:cursor-pointer">
+            <button class="search-open flex items-center gap-2 p-2 rounded text-[var(--text)] hover:text-(color:--navbar-hover) hover:cursor-pointer">
               <svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                 <path d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
@@ -68,7 +71,7 @@
       {% if site.data.menu %}
         {% for item in site.data.menu.items %}
         <li>
-          <a class="block p-2 rounded text-[var(--text)] hover:text-blue-400 {% if item.url == page.url %}bg-[var(--navbar-active-item)] hover:text-[var(--text)]!  {% endif %}"
+          <a class="block p-2 rounded text-[var(--text)] hover:text-(color:--navbar-hover) {% if item.url == page.url %}bg-[var(--navbar-active-item)] hover:text-[var(--text)]!  {% endif %}"
              href="{{ item.url | relative_url }}">
             {{ item.title }}
           </a>

@@ -102,11 +102,7 @@ The source stylesheet is:
 assets/css/merida.src.css
 ```
 
-It imports Tailwind CSS and the typography plugin, defines CSS variables for theme colors, and adds custom component styling. The compiled file is:
-
-```text
-assets/css/merida.css
-```
+It imports Tailwind CSS, the typography plugin, and the theme palettes, and adds shared component styling. The build writes `assets/css/merida.css`.
 
 Build it with:
 
@@ -122,40 +118,13 @@ npm run css:watch
 
 ## Theme Colors
 
-Merida uses CSS custom properties for light, dark, and system modes. The main groups are:
+Edit `_styles/palettes.css` when maintaining the theme from source. It defines the shared color variables, such as `--bg-main`, `--text`, `--link`, and `--border-main`, that components and syntax highlighting use.
 
-- `:root`
-- `html[data-theme="light"]`
-- `html[data-theme="dark"]`
-- `html[data-theme="system"]` inside `prefers-color-scheme` media queries
+- The `:root` block defines the vanilla light palette and the values shared by both vanilla modes.
+- The `@variant vanilla-dark` block overrides those values for vanilla dark mode and for system mode when the device prefers dark.
+- Edit `--hacker-bg`, `--hacker-surface`, `--hacker-hover`, and `--hacker-green` to change Hacker’s base palette. The texture uses the `--hacker-texture-*` and `--hacker-scanline` colors in the same block.
 
-Common variables:
-
-```css
---bg-main
---border-main
---navbar-bg
---navbar-active-item
---text
---text-bold
---modal
---footer
---tag
---tag-text
---post-cover
---card
---bibtext
---table-header
---table-header-bg
---table-text
---table-row-hover
---search-row-hover
---search-bar-bg
---time
---research-box-bg
-```
-
-Change variables in `assets/css/merida.src.css`, then rebuild CSS.
+Run `npm run css:build` after editing the palette file. To select a bundled variant for your site, set `merida_variant` in `_config.yml`. [Theme variant configuration](configuration.md#theme-variant)
 
 ## Content Width
 
@@ -171,19 +140,15 @@ Change this utility if you want a wider or narrower layout.
 
 ## Fonts
 
-The source CSS imports Source Sans 3 from Google Fonts and maps it to the Tailwind theme:
+Vanilla uses the shared `--font-main` setting in `assets/css/merida.src.css`. Hacker overrides it with the browser’s monospace font.
 
-```css
---font-main: var(--font-sans);
-```
-
-To change fonts, update the import and `@theme` font variables, then rebuild CSS.
+After editing the font settings, rebuild the stylesheet with `npm run css:build`.
 
 ## JavaScript
 
 Theme scripts live in `assets/scripts`:
 
-- `theme-switch.js`: light, dark, and system mode toggle.
+- `theme-switch.js`: light, dark, and system mode toggle for vanilla.
 - `navbar.js`: mobile menu.
 - `search.js`: Pagefind modal behavior.
 - `copy-code.js`: copy buttons for code blocks and BibTeX blocks.

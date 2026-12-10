@@ -12,7 +12,7 @@ latest_news:
   enabled: true
 ---
 
-Merida is a compact Jekyll theme for people who want a fast personal site without giving up the details that make long-form technical content pleasant to read. This showcase uses generic content so you can see how the theme handles an about page, posts, news, project lists, publications, MathJax, syntax highlighting, search, and dark mode.
+Merida is a compact Jekyll theme for people who want a fast personal site without giving up the details that make long-form technical content pleasant to read. This showcase uses generic content so you can see how the theme handles an about page, posts, news, project lists, publications, MathJax, syntax highlighting, search, and theme variants.
 
 The layout is designed for a researcher, engineer, writer, or small technical team. The right-side profile image is optional, latest posts and latest news can be enabled per page, and navigation is driven from YAML data files.
 

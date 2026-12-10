@@ -24,7 +24,7 @@
     {% endif %}
   </h2>
 
-  <p class="text-neutral-500 font-light! text-base italic">
+  <p class="text-(color:--bib-venue) font-light! text-base italic">
     {% if cleaned_booktitle != "" %}
     <span>{{ cleaned_booktitle }},</span>
     {% endif %}
@@ -43,22 +43,22 @@
 
   <!-- Optional abstract -->
   {% if entry.abstract %}
-  <p class="text-neutral-600 text-sm">{{ entry.abstract | truncate: 250, "..." }}</p>
+  <p class="text-(color:--bib-abstract) text-sm">{{ entry.abstract | truncate: 250, "..." }}</p>
   {% endif %}
 
   <!-- Links -->
   <div class="flex flex-wrap gap-3 text-sm mb-1">
     {% if entry.url %}
-    <a class="prose px-2 border rounded-md text-[#55A194]! hover:bg-[#DDECE9]" href="{{ entry.url }}">Paper</a>
+    <a class="prose px-2 border rounded-md text-(color:--paper-link)! hover:bg-(--paper-hover)" href="{{ entry.url }}">Paper</a>
     {% endif %}
     {% if entry.code %}
-    <a class=" prose text-[#F16A6F]! px-2 border rounded-md  hover:bg-[#FCE1E2]" href="{{ entry.code }}">Code</a>
+    <a class=" prose text-(color:--code-link)! px-2 border rounded-md  hover:bg-(--code-hover)" href="{{ entry.code }}">Code</a>
     {% endif %}
     {% if entry.slides %}
-    <a class=" prose text-violet-500! px-2 border rounded-md  hover:bg-violet-200" href="{{ entry.slides | relative_url }}">Slides</a>
+    <a class=" prose text-(color:--slides-link)! px-2 border rounded-md  hover:bg-(--slides-hover)" href="{{ entry.slides | relative_url }}">Slides</a>
     {% endif %}
     {% if entry.bibtex %}
-    <button class="prose hover:cursor-pointer px-2 border rounded-md text-blue-500!  hover:bg-blue-100 bibtex-toggle" type="button">BibTeX</button>
+    <button class="prose hover:cursor-pointer px-2 border rounded-md text-(color:--bibtex-link)!  hover:bg-(--bibtex-hover) bibtex-toggle" type="button">BibTeX</button>
     {% endif %}
   </div>
 

@@ -18,7 +18,7 @@
   <a href="https://j0m0k0.github.io/jekyll-theme-merida/">Live showcase</a>
 </p>
 
-Merida ships with layouts for an about page, blog, news, projects, and publications, plus dark mode, MathJax, Rouge syntax highlighting, copy buttons for code blocks, Pagefind search, SEO metadata, RSS feeds, and sitemap generation.
+Merida ships with layouts for an about page, blog, news, projects, and publications, plus selectable color variants, MathJax, Rouge syntax highlighting, copy buttons for code blocks, Pagefind search, SEO metadata, RSS feeds, and sitemap generation.
 
 <p align="center">
   <img src="assets/brand/merida-screenshot.png" alt="Merida theme screenshot" width="920">
@@ -30,7 +30,7 @@ See [Installation](docs/installation.md) for startup paths, use cases, pros, con
 
 ## Features
 
-- Responsive Tailwind CSS design with light, dark, and system theme modes.
+- Responsive Tailwind CSS design with the default `vanilla` variant and the dark-only `hacker` variant.
 - Blog and news collections with dedicated listing layouts.
 - About page layout with optional profile image, latest posts, and latest news.
 - Project list driven by `_data/repos.yaml`.
@@ -80,6 +80,7 @@ description: A minimal, responsive and feature-rich Jekyll theme for technical w
 url: "https://example.com"
 baseurl: ""
 permalink: /blog/:slug/
+merida_variant: vanilla # Set to hacker for the dark-only palette.
 
 footer:
   show_last_update: true
