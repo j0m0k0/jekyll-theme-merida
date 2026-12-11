@@ -4,6 +4,7 @@ title: "About Merida"
 permalink: /
 profile:
   image: /assets/img/profile_photo.jpg
+  grayscale: false
   alt: Photo by Vicky Hladynets, Unsplash
   caption: Photo by <a href="https://unsplash.com/@vhladynets" target="_blank">Vicky Hladynets</a>, <a href="https://unsplash.com/" target="_blank">Unsplash</a>
 latest_posts:

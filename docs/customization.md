@@ -70,11 +70,13 @@ Change the about page front matter:
 ```yaml
 profile:
   image: /assets/img/profile_photo.jpg
+  grayscale: true
   alt: Profile photo
   caption: Optional caption
 ```
 
 Put your image in `assets/img` or use an external URL.
+Set `grayscale` to `true` for a black-and-white photo. The default is `false`.
 
 ## Favicons
 

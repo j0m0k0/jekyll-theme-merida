@@ -1,5 +1,10 @@
 # Change Log
 
+## v0.0.21
+
+- Add the `profile.grayscale` option for black-and-white About page photos. It defaults to `false`.
+- Remove the drop shadow from About page profile photos.
+
 ## v0.0.20
 
 - Add the dark-only Hacker variant with a green-on-black palette, CRT scanline texture, monospace type, and dotted links. Set `merida_variant: hacker` in `_config.yml` to enable it.

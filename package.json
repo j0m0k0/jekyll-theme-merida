@@ -1,6 +1,6 @@
 {
   "name": "jekyll-theme-merida",
-  "version": "0.0.20",
+  "version": "0.0.21",
   "description": "A minimal, responsive Jekyll theme for personal, academic, and technical writing websites.",
   "scripts": {
     "css:build": "tailwindcss -i assets/css/merida.src.css -o assets/css/merida.css --minify",

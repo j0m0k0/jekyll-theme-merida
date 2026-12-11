@@ -39,6 +39,7 @@ title: "About Me"
 permalink: /
 profile:
   image: /assets/img/profile_photo.jpg
+  grayscale: false
   alt: Profile photo
   caption: Optional caption
 latest_posts:
@@ -51,6 +52,7 @@ latest_news:
 Supported keys:
 
 - `profile.image`: path or URL for the profile image.
+- `profile.grayscale`: set to `true` to display the photo in black and white. Defaults to `false`.
 - `profile.alt`: accessible alt text.
 - `profile.caption`: optional caption rendered below the image.
 - `latest_posts.enabled`: shows the five latest posts.
